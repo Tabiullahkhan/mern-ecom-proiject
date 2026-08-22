@@ -1,7 +1,6 @@
 const jwt = require('jsonwebtoken');
 const User = require('../models/User');
-const { generateAccessToken, generateRefreshToken } = require('../utils/GenerateTokens');
-
+const { generateAccessToken, generateRefreshToken } = require('../utils/generateTokens');
 // @desc   Register a new user
 // @route  POST /api/auth/register
 const registerUser = async (req, res) => {
